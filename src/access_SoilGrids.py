@@ -1,0 +1,1 @@
+# https://docs.isric.org/globaldata/soilgrids/

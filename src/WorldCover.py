@@ -1,0 +1,1 @@
+# https://esa-worldcover.org/en/data-access
