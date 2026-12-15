@@ -1,0 +1,13 @@
+Parameter,Unit,LDL
+pH_CaCl2,-,
+CEC,meq/100 g,0.1
+TC (NGU),wt%,0.07
+TOC,wt%,0.1
+TS (NGU),wt%,0.01
+TC (TU BA FG),wt%,0.1
+TN (TU BA FG),wt%,0.01
+TS (TU BA FG),wt%,0.005
+Suszeptibility,10-6 m3/kg,
+Sand,%,1
+Silt,%,1
+Clay,%,1
